@@ -34,10 +34,8 @@
 2. [Objetivos](#-objetivos)
 3. [Estructura del Repositorio](#-estructura-del-repositorio)
 4. [Diseño, Fabricación y Componentes](#-diseño-fabricación-y-componentes)
-5. [Arquitectura del Sistema y Control](#-arquitectura-del-sistema-y-control)
-6. [Resultados y Discusión](#-resultados-y-discusión)
-7. [Conclusiones](#-conclusiones)
-8. [Referencias](#-referencias)
+5. [Resultados y Discusión](#-resultados-y-discusión)
+6. [Conclusiones](#-conclusiones)
 
 ---
 
