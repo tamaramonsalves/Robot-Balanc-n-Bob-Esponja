@@ -60,7 +60,7 @@ Basado en el principio dinámico de un péndulo invertido móvil, el sistema uti
 | :--- | :--- |
 | 💻 **[`Códigos/`](./Códigos)** | Firmware en Arduino/C++ con filtrado complementario, compensación de zona muerta y lazo de control $PD + K_v$. |
 | 📐 **[`CAD/`](./CAD)** | Modelos 3D paramétricos y archivos de fabricación para corte láser e impresión 3D. |
-| 🔌 **[`diagramas/`](./diagramas)** | Esquemas eléctricos de conexión y diagrama de bloques del sistema de control. |
+| 🔌 **[`Conexiones/`](./Conexiones)** | Esquemas eléctricos de conexión y diagrama de bloques del sistema de control. |
 | 📊 **[`Presentaciones/`](./Presentaciones)** | Presentaciones de avance, póster final y material de defensa del curso. |
 | 🖼️ **[`Fotos y Videos/`](./Fotos_y_Videos_Bob_Esponja)** | Fotografías del montaje, pruebas experimentales y gráficas de respuesta del sistema. |
 
