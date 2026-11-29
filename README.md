@@ -80,15 +80,22 @@ El prototipo pasó del modelado CAD a su construcción física combinando manufa
 
 ---
 
-## ⚙️ Arquitectura del Sistema y Control
+## 📈 Resultados y Discusión
+* **Elección de $K_i = 0$:** Se descartó el término integral debido a que introducía sobreoscilación y oscilaciones lentas alrededor del punto de equilibrio.
+* **Compromiso en $K_v$:** Aumentar $K_v$ (por ejemplo, a $K_v = 0,05$ frente a empujones fuertes, donde se observan picos de $+6,06^\circ$ a $-7,19^\circ$ y saturación del *setpoint* en $\pm V_{\text{MAX}}$ con $t_s = 2,7\text{ s}$) acelera la recuperación tras una perturbación, pero incrementa la sobreoscilación. Por ello, se seleccionó **$K_v = 0,03$** como compromiso óptimo entre rapidez y estabilidad.
+* **Métricas experimentales ($K_v = 0,03$):**
+  * **Tiempo de establecimiento ante empujón suave ($t_s$):** $\approx 3,4\text{ s}$ (con excursiones acotadas entre $+1,75^\circ$ y $-1,77^\circ$).
+  * **Error en estado estacionario ($e_{ss}$):** $\approx 0,7^\circ$.
+  * **Ruido angular en reposo:** $\approx \pm 0,2^\circ$.
 
-### Flujo de Señales
-```mermaid
-flowchart LR
-    A[IMU MPU9255] --> B[Filtro Complementario]
-    B --> C["Controlador PD + Kv"]
-    C --> D[Señal PWM]
-    D --> E[Driver L298N]
-    E --> F[Motores DC]
-    F --> G[Dinámica del Robot]
-    G -.-> A
+---
+
+## ✅ Conclusiones
+* Se logró integrar diseño mecánico, sensado inercial, electrónica de potencia y control automático en un único prototipo funcional.
+* El controlador **PD con realimentación de velocidad ($K_v = 0,03$)** permitió sostener el equilibrio vertical y recuperar la posición del robot frente a perturbaciones externas.
+* Las principales limitaciones experimentales identificadas fueron la **zona muerta** de los actuadores, las asimetrías físicas entre ambos motores DC y las variaciones de voltaje de la batería durante la operación.
+
+---
+
+## 📚 Referencias
+* Documentación y guías del curso **ME4250 Mecatrónica**, Laboratorio de Mecatrónica y Robótica (LEMUR - DIMEC), Universidad de Chile.
